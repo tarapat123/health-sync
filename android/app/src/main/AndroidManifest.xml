@@ -61,7 +61,7 @@
     <application
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
-        android:label="Health Sync"
+        android:label="Health Sync Personal"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:theme="@style/Theme.HealthSync">
 
