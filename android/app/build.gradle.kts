@@ -8,7 +8,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.healthsync"
+        applicationId = "com.healthsync.personal"
         minSdk = 26
         targetSdk = 34
         versionCode = 2
